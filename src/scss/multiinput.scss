@@ -1,0 +1,26 @@
+.inputWrapper {
+	position: relative;
+	.inputElement {
+		margin-right: 50px;
+	}
+	.add, .remove {
+		position: absolute;
+		top: 25px;
+		right: 0;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		cursor: pointer;
+	}
+	.add {
+		right: 25px;
+	}
+	.sr-only {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+	}
+}

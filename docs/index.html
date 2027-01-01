@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MultiInput Demo</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" rel="stylesheet">
+    <link crossorigin="anonymous" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" rel="stylesheet">
+    <link href="dist/multiinput.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <h1>MultiInput Demo</h1>
+    <form>
+        <textarea class="form-control" id="participants" name="participants">[{"tn_firstname":"ab","tn_lastname":"cd"},{"tn_firstname":"ef","tn_lastname":"gh"}]</textarea>
+        <button type="button" class="btn btn-default" id="clear-participants">Clear all</button>
+    </form>
+</div>
+<template id="participant">
+    <div class="row inputElement">
+        <div class="col-xs-12">Participant <span class="number">1</span></div>
+        <div class="form-group col-xs-6">
+            <input class="form-control" name="tn_firstname" placeholder="First name" type="text">
+        </div>
+        <div class="form-group col-xs-6">
+            <input class="form-control" name="tn_lastname" placeholder="Last name" type="text">
+        </div>
+    </div>
+</template>
+<script src="dist/multiinput.min.js"></script>
+<script>
+    var participants = new MultiInput('#participants', {
+        json: true,
+        input: document.getElementById('participant'),
+        limit: 10
+    });
+    document.getElementById('clear-participants').addEventListener('click', function () {
+        participants.clear();
+    });
+</script>
+</body>
+</html>

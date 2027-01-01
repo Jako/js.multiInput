@@ -1,0 +1,2 @@
+.inputWrapper{position:relative}.inputWrapper .inputElement{margin-right:50px}.inputWrapper :is(.add,.remove){position:absolute;top:25px;right:0;padding:0;border:0;background:#0000;cursor:pointer}.inputWrapper .add{right:25px}.inputWrapper .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+/*! js.multiinput * Version: 1.0.0 * Build date: 2027-01-01 */

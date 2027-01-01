@@ -1,0 +1,22 @@
+{
+    "name": "js.multiinput",
+    "version": "1.0.0",
+    "description": "Transform a textarea into multiple inputs, without dependencies",
+    "author": "Thomas Jakobi <office@treehillstudio.com>",
+    "main": "src/js/multiinput.js",
+    "scripts": {
+        "build": "node build.js",
+        "watch": "node --watch-path=src build.js",
+        "build:scripts": "node build.js scripts",
+        "build:sass": "node build.js sass",
+        "test": "node --test"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.6.2",
+        "cssnano": "^10.3.0",
+        "jsdom": "^27.0.0",
+        "postcss": "^8.5.35",
+        "sass": "^1.106.1",
+        "terser": "^5.51.2"
+    }
+}
